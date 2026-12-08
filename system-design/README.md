@@ -17,6 +17,7 @@ search for the function name.
 | 3 | [03-authentication.md](03-authentication.md) | How does login work, what is a token, how is it checked? |
 | 4 | [04-authorization.md](04-authorization.md) | Once logged in, what are you allowed to do? |
 | 5 | [05-request-trace.md](05-request-trace.md) | One real request, traced step by step through every layer. |
+| 6 | [06-code-quality-review.md](06-code-quality-review.md) | Is the code any good? Pros, cons, and what to fix first. |
 
 ## The one-paragraph summary
 
